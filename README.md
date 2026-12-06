@@ -105,7 +105,7 @@ Compact result artifacts are included under `results/`:
   - HumanGEM tx2gene log2 results
   - iMAT HumanGEM-rule results
   - iMAT Alzheimer-objective results
-- One final PDF report in `results/reports/final_gemsplice_humangem_imat_report.pdf`
+- One final PDF report in `results/reports/final_gemsplice_humangem_imat_report.pdf`. The report and its generator, `src/python/build_final_master_report.py`, are written in Turkish; the figures, tables and this README are in English.
 
 ## Reproducibility Notes
 
